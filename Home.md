@@ -33,6 +33,10 @@ Welcome to the 3KU_Owners_Club wiki!
 # Replacement parts
 
 # Slicer Configuration
+* Cura
+* Simplify3d
+* Cura for OctoPrint
+* slic3r
 
 # Links
 ### Communities
