@@ -60,3 +60,8 @@ Welcome to the 3KU_Owners_Club wiki!
 * 3KU Owners Club on google+: [plus.google.com](https://plus.google.com/u/0/communities/113517103510993688714)
 * Discord channel for 3KU Owners Club: [discord.gg](https://discord.gg/r6x97sK)
 * Github page for the Delta 3KU 3D Printer: [github.com](https://github.com/eltacoloco/3KU_Owners_Club)
+
+### Software
+* Cura: [ultimaker.com](https://ultimaker.com/en/products/ultimaker-cura-software)
+* Arduino IDE old releases (1.0.5 is used with the original firmware): [arduino.cc](https://www.arduino.cc/en/Main/OldSoftwareReleases#previous)
+* Latest Arduino IDE: [arduino.cc](https://www.arduino.cc/en/Main/Software)
