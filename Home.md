@@ -27,9 +27,10 @@ Welcome to the 3KU_Owners_Club wiki!
 ### Additional assembly instructions
 > These are the most asked questions when assembling
 
-### Calibration
+### Bed Calibration
 * [How to calibrate the printer using M666](https://www.youtube.com/watch?v=zyWeJFmEgXI)
 
+### Calibration
 
 ### General
 
