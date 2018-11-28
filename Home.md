@@ -1,6 +1,6 @@
 Welcome to the 3KU_Owners_Club wiki!
 
-## Delta 3KU 3D Printer
+## 3KU Easy Delta 3D Printer
 
 
 
