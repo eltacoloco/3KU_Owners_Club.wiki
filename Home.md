@@ -65,3 +65,6 @@ Welcome to the 3KU_Owners_Club wiki!
 * Cura: [ultimaker.com](https://ultimaker.com/en/products/ultimaker-cura-software)
 * Arduino IDE old releases (1.0.5 is used with the original firmware): [arduino.cc](https://www.arduino.cc/en/Main/OldSoftwareReleases#previous)
 * Latest Arduino IDE: [arduino.cc](https://www.arduino.cc/en/Main/Software)
+* Repetier Host: [repetier.com](https://www.repetier.com/)
+* Printrun/Pronterface: [pronterface.com](http://www.pronterface.com/)
+* Slic3r: [slic3r.org](https://slic3r.org/download/)
