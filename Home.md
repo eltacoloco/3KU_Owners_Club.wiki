@@ -14,6 +14,7 @@ Welcome to the 3KU_Owners_Club wiki!
 > These are the most asked questions when assembling
 
 ### Calibration
+* [How to calibrate the printer using M666](https://www.youtube.com/watch?v=zyWeJFmEgXI)
 
 ### General
 
