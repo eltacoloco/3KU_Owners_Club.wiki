@@ -69,3 +69,4 @@ Welcome to the 3KU_Owners_Club wiki!
 * Repetier Host: [repetier.com](https://www.repetier.com/)
 * Printrun/Pronterface: [pronterface.com](http://www.pronterface.com/)
 * Slic3r: [slic3r.org](https://slic3r.org/download/)
+* Data comparison tool WinMerge: [winmerge.org](http://winmerge.org/downloads/?lang=en)
