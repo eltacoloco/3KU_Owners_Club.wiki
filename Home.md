@@ -41,6 +41,7 @@ Welcome to the 3KU_Owners_Club wiki!
 ### Printable Things
 
 # Upgrades
+### [Merging from a old marlin firmware to a newer version manually](https://github.com/eltacoloco/3KU_Owners_Club/wiki/Merging-from-a-old-marlin-firmware-to-a-newer-version)
 ### Alternative boards
 ### Hardware
 ### Extruder
